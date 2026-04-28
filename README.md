@@ -1,36 +1,171 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 One-Day Job Board (CUET Micro-Gig Platform)
 
-## Getting Started
+## 📌 Overview
+The **One-Day Job Board** is a web-based micro-gig platform designed exclusively for CUET students. It connects students with short-term, single-day job opportunities (“micro-gigs”), enabling them to earn income without disrupting their academic commitments.
 
-First, run the development server:
+This platform also helps faculty members, clubs, and campus organizations quickly find reliable assistance for small-scale tasks.
 
+---
+
+## 🎯 Motivation
+CUET students often struggle to balance:
+- Academic workload  
+- Financial needs  
+- Lack of flexible job opportunities  
+
+Despite having valuable skills (programming, design, writing, data analysis), there is no structured platform within the campus to monetize them.
+
+Existing solutions like:
+- Social media groups → ❌ Unreliable, no verification  
+- Global freelancing platforms → ❌ Complex & competitive  
+
+👉 This project solves the problem by creating a **trusted, student-only micro-job ecosystem**.
+
+---
+
+## 💡 Key Features
+
+### 🔹 Core Modules
+1. **Job Posting Module**
+   - Post job descriptions, skills, duration, and payment
+
+2. **Job Browsing & Acceptance**
+   - Browse available jobs
+   - Accept tasks based on skills and availability
+
+3. **Work Submission & Review**
+   - Submit completed work
+   - Rating & feedback system for quality assurance
+
+---
+
+### 🤖 AI-Powered Features
+- Smart job recommendations  
+- Resume improvement suggestions  
+- AI-assisted job description optimization  
+- Skill-based matching using embeddings  
+
+---
+
+## 🧩 Applications
+The platform can be used for:
+
+- 🎨 Poster & design tasks  
+- 🛠️ Small development/debugging work  
+- 📊 Data analysis & research assistance  
+- 📝 Documentation & report formatting  
+- 🎤 Event logistics and support  
+
+---
+
+## 🌍 Impact
+
+- 💰 Provides instant earning opportunities for students  
+- 📉 Reduces financial pressure  
+- 🤝 Encourages collaboration across departments  
+- 🧠 Enhances real-world skills & portfolio building  
+- 🔐 Builds a verified and trusted campus ecosystem  
+
+---
+
+## 🏗️ Tech Stack
+
+### 🖥️ Frontend
+- Next.js  
+- Tailwind CSS  
+
+### ⚙️ Backend
+- FastAPI (Python)  
+- Authentication via CUET email verification  
+
+### 🗄️ Database
+- PostgreSQL  
+
+### 🤖 AI Integration
+- LLM APIs for text enhancement  
+- Embedding-based recommendation system  
+
+### 🚀 Deployment & Tools
+- GitHub (Version Control)  
+- Vercel / Netlify (Frontend)  
+- Render (Backend & Database Hosting)  
+
+---
+
+## 💻 System Requirements
+
+### Hardware
+- Minimum 8GB RAM  
+- Standard Laptop/PC  
+- Stable Internet Connection  
+
+### Software
+- Node.js  
+- Python 3.10+  
+- PostgreSQL  
+
+---
+
+## 🔐 User Roles
+
+- **Students**
+  - Browse and complete jobs  
+  - Submit work and receive ratings  
+
+- **Job Providers (Faculty/Clubs/Students)**
+  - Post tasks  
+  - Review submissions  
+  - Provide feedback  
+
+---
+
+## ⚡ Getting Started
+
+### 1️⃣ Clone the Repository
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/your-username/one-day-job-board.git
+cd one-day-job-board
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2️⃣ Setup Backend
+```bash
+cd backend
+pip install -r requirements.txt
+uvicorn main:app --reload
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3️⃣ Setup Frontend
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🔮 Future Enhancements
 
-To learn more about Next.js, take a look at the following resources:
+- 💳 Integrated payment system (bKash/Nagad)  
+- 📱 Mobile app version  
+- 🧠 Advanced AI skill-matching engine  
+- 🏆 Gamification (badges, streaks, leaderboards)  
+- 📊 Analytics dashboard  
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🤝 Contribution
 
-## Deploy on Vercel
+Contributions are welcome!  
+If you’d like to improve this project:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Fork the repo  
+2. Create a new branch  
+3. Make your changes  
+4. Submit a Pull Request  
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 📜 License
+This project is intended for academic and educational purposes.
+
+--- 
